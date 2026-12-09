@@ -68,5 +68,6 @@ Soal disusun secara orisinal mengikuti pola dan kisi-kisi SKD CPNS 2020–2026, 
 
 ## Versi
 
+- **1.2.0** — seluruh soal TKP (197) ditulis ulang ke tingkat sulit: pilihan jawaban lebih seimbang panjangnya dan selisih skor 4–5 lebih tipis.
 - **1.1.0** — profil di perangkat, kode cadangan, dukungan instal (manifest, ikon), pesan offline.
 - **1.0.0** — rilis awal: 508 soal, latihan, tryout CAT, hasil, statistik, materi TWK.
