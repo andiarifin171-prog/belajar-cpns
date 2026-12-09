@@ -68,6 +68,7 @@ Soal disusun secara orisinal mengikuti pola dan kisi-kisi SKD CPNS 2020–2026, 
 
 ## Versi
 
+- **1.4.0** — seluruh soal TIU (150) ditulis ulang ke tingkat sulit (deret bertingkat, silogisme multi-premis, analitis multisyarat, soal cerita beberapa langkah); semua jawaban hitungan dan analitis diverifikasi program; generator numerik mode sulit.
 - **1.3.0** — seluruh soal TWK (143) ditulis ulang ke tingkat HOTS: soal kasus dan analisis pasal, pengecoh lebih mirip, panjang jawaban seimbang.
 - **1.2.0** — seluruh soal TKP (197) ditulis ulang ke tingkat sulit: pilihan jawaban lebih seimbang panjangnya dan selisih skor 4–5 lebih tipis.
 - **1.1.0** — profil di perangkat, kode cadangan, dukungan instal (manifest, ikon), pesan offline.
